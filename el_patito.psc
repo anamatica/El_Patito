@@ -1,36 +1,43 @@
-//Calcula el promedio de una lista de N datos
-
-Algoritmo Promedio
+Algoritmo Promedios_Multiples
 	
-	Escribir "Ingrese la cantidad de datos:"
-	Repetir
+	Definir continuar Como Caracter
+	continuar <- "si"
+	
+	Mientras continuar = "si" o continuar = "SI" o continuar = "Si" o continuar = "pato" Hacer
 		
-		Leer n
-		Si n<=0 Entonces
-			Escribir "El número debe ser positivo y distinto de cero."
-			Escribir "Introduzca un número válido."
-		Fin Si
-		
-	Hasta Que n>0
-	
-	acum<-0
-	
-	Para i<-1 Hasta n Hacer
-		Escribir "Ingrese el dato ",i,":"
+		// Solicitar cantidad de datos
+		Escribir "Ingrese la cantidad de datos:"
 		Repetir
-			Leer dato
-			Si dato<0 Entonces
-				Escribir "El dato debe ser positivo."
-				Escribir "Ingrese el dato ",i,":"
+			Leer n
+			Si n <= 0 Entonces
+				Escribir "El nÃºmero debe ser positivo y distinto de cero."
 			Fin Si
-		Hasta Que dato>=0
+		Hasta Que n > 0
 		
-		acum<-acum+dato
-	Fin Para
+		acum <- 0
+		
+		// Leer los datos y acumular
+		Para i <- 1 Hasta n Hacer
+			Escribir "Ingrese el dato ", i, ":"
+			Repetir
+				Leer dato
+				Si dato < 0 Entonces
+					Escribir "El dato debe ser positivo."
+				Fin Si
+			Hasta Que dato >= 0
+			acum <- acum + dato
+		Fin Para
+		
+		// Calcular promedio
+		prom <- acum / n
+		Escribir "El promedio es: ", prom
+		
+		// Preguntar si desea continuar
+		Escribir "Â¿Desea calcular otro promedio? (si/no):"
+		Leer continuar
+		
+	Fin Mientras
 	
-	prom<-acum/n
-	
-	Escribir "El promedio es: ",prom
+	Escribir "Fin del programa. Gracias."
 	
 FinAlgoritmo
-
