@@ -9,8 +9,8 @@ Algoritmo Promedio   //Calcula el promedio de una lista de N datos
 			Repetir
 				Leer n
 				Si n<=0 Entonces
-					Escribir "El n?mero debe ser positivo y distinto de cero."
-					Escribir "Introduzca un n?mero v?lido."
+					Escribir "El numero debe ser positivo y distinto de cero."
+					Escribir "Introduzca un numero valido."
 				Fin Si
 			Hasta Que n>0
 			acum<-0
